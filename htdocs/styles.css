@@ -1,0 +1,152 @@
+#container {
+    width: 95%;
+    margin: 20px auto;
+    border: 5px solid black;
+    border-radius: 25px;
+    background-image: url("../media/background.png");
+    background-size: contain;
+    background-position: center;
+}
+#header {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 25px 25px 0 0;
+    background-color: #9328eb;
+}
+#navbar {
+    font-size: 1.2em;
+    display: flex;
+    justify-content: space-between;
+    border: 2px solid black;
+}
+#flex {
+    display: flex;
+    justify-content: space-between;
+    justify-content: space-around;
+}
+#swbd {
+    width: 95%;
+    margin: auto;
+    display: flex;
+    clear: both;
+    gap: 15px;
+    align-items: stretch;
+}
+#gallery {
+    width: 95%;
+    margin: auto;
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 10px;
+}
+#footer {
+    width: 95%;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+}
+#bullet {
+    font-size: 1.2em;
+}
+#img1 {
+    width: 23%;
+    height: 23%;
+    border: 2px solid black;
+}
+#img2 {
+    width: 65px;
+    height: 65px;
+    padding: 5px;
+}
+.style1 {
+    border: 2px solid black;
+    padding: 5px;
+}
+.style2 {
+    text-align: center;
+}
+.style3 {
+    border: 2px solid black;
+    border-radius: 15px;
+    padding: 5px;
+    text-align: justify;
+    width: 95%;
+    margin: auto;
+    background-color: #fff986;
+}
+.style4 {
+    border: 2px solid black;
+    border-radius: 15px;
+    padding: 5px;
+    text-align: justify;
+    flex: 1;
+    margin: 0;
+    display: block;
+}
+.style5 {
+    width: 95%;
+    margin: auto;
+    justify-content: space-between;
+}
+.style6 {
+    text-align: justify;
+    padding: 5px;
+}
+.style7 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.style8 {
+    width: 95%;
+    display: flex;
+    align-self: center;
+    gap: 15px;
+    margin: auto;
+    overflow: hidden;
+}
+.border {
+    border: 2px solid black;
+    margin: 5px;
+}
+.curve {
+    border-radius: 15px
+}
+.flex {
+    display: flex;
+}
+img {
+    width: 20px;
+    height: 20px;
+    margin: 2px;
+}
+.img {
+    width: 70%;
+    height: 70%;
+    min-width: 200px;
+    max-width: 250px;
+    padding: 5px;
+    overflow: hidden;
+}
+p {
+    margin: 5px;
+}
+table {
+    margin: 10px auto;
+}
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+.yellow {
+    background-color: #fff986;
+}
+.purple {
+    background-color: #9328eb;
+}
+.white {
+    background-color: white;
+}
